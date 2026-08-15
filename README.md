@@ -1,19 +1,22 @@
 # Hi 👋 I'm Subhash Verma
 
-### 📱 Android Developer | Kotlin | Jetpack Compose | Java
+### 📱 Android & Flutter Developer | Kotlin | Java | Dart | Jetpack Compose
 
-I am an **Android Developer with 4.6+ years of experience** building scalable and high-performance mobile applications.
-I specialize in **modern Android development using Kotlin, Jetpack libraries, and clean architecture**.
+I am an **Android Developer with 4.6+ years of experience** building scalable and high-performance mobile applications. I specialize in **modern Android development using Kotlin, Jetpack Compose, Java, and Clean Architecture**, and I am also developing cross-platform mobile applications using **Flutter and Dart**.
 
 ---
 
 ## 🚀 About Me
 
-* 📱 Android Developer with **4.6+ years experience**
+* 📱 Android Developer with **4.6+ years of experience**
+* 🦋 Flutter & Dart Developer
 * 💡 Strong experience in **Kotlin, Java, XML, Jetpack Compose**
 * 🔗 Experienced in **REST API integration**
-* 🧠 Focused on **Clean Architecture & MVVM**
-* ⚡ Passionate about creating **scalable and maintainable mobile apps**
+* 🧠 Strong understanding of **Clean Architecture & MVVM**
+* ⚡ Experience with **Flutter UI development and responsive design**
+* 🔥 Experience with **Firebase and Push Notifications**
+* 📦 Familiar with **Provider and state management in Flutter**
+* 🚀 Interested in building scalable and maintainable mobile applications
 
 ---
 
@@ -23,50 +26,85 @@ I specialize in **modern Android development using Kotlin, Jetpack libraries, an
 
 * Kotlin
 * Java
+* Dart
 
-### Android Development
+### 📱 Android Development
 
 * Android SDK
 * Jetpack Compose
+* XML Layouts
 * MVVM Architecture
 * Clean Architecture
 * Android Jetpack Libraries
+* Coroutines & Flow
+* Room Database
 
-### UI Development
+### 🦋 Flutter Development
 
-* XML Layouts
-* Jetpack Compose UI
+* Flutter
+* Dart
 * Material Design
+* Responsive UI
+* Provider
+* REST API Integration
+* JSON Parsing
+* Firebase
+* Android & iOS Development
 
-### Libraries & Tools
+### 🔗 Libraries & Technologies
 
 * Retrofit
 * OkHttp
 * Gson
 * Coroutines
 * Room Database
+* Firebase
+* Provider
+* REST APIs
 
-### Tools
+### 🛠 Tools
 
 * Android Studio
+* VS Code
 * Git & GitHub
 * Firebase
 * Postman
+* Git
 
 ---
 
 ## 📱 Android Development Skills
 
 * REST API Integration
-* App Architecture (MVVM)
+* MVVM Architecture
+* Clean Architecture
+* Jetpack Compose
+* Kotlin Coroutines & Flow
+* Room Database
+* Firebase Integration
+* Push Notifications
 * Performance Optimization
-* Modular Codebase
 * Third-Party SDK Integration
 * Play Store App Deployment
 
 ---
 
-## 📂 Featured Android Projects
+## 🦋 Flutter Development Skills
+
+* Flutter UI Development
+* Dart Programming
+* Responsive UI Design
+* REST API Integration
+* Provider State Management
+* Firebase Integration
+* Push Notifications
+* Navigation & Routing
+* JSON Model Parsing
+* Android & iOS Application Development
+
+---
+
+## 📂 Featured Projects
 
 ### 📱 E-Commerce Android App
 
@@ -75,10 +113,25 @@ Features:
 * Product listing
 * Cart management
 * Secure checkout
-* API integration
+* REST API integration
+* MVVM architecture
 
-Tech Stack:
-Kotlin • MVVM • Retrofit • Coroutines
+**Tech Stack:** Kotlin • Jetpack Compose • MVVM • Retrofit • Coroutines
+
+---
+
+### 🦋 Flutter Weather App
+
+Features:
+
+* Current weather information
+* City/location search
+* Hourly forecast
+* Multi-day forecast
+* Air-quality information
+* Responsive Flutter UI
+
+**Tech Stack:** Flutter • Dart • Provider • REST API
 
 ---
 
@@ -89,9 +142,9 @@ Features:
 * Real-time messaging
 * Push notifications
 * User authentication
+* Firebase integration
 
-Tech Stack:
-Kotlin • Firebase • MVVM
+**Tech Stack:** Kotlin • Firebase • MVVM
 
 ---
 
@@ -102,24 +155,34 @@ Features:
 * Real-time weather API
 * City search
 * Forecast data
+* REST API integration
 
-Tech Stack:
-Kotlin • Retrofit • Coroutines • MVVM
+**Tech Stack:** Kotlin • Retrofit • Coroutines • MVVM
 
 ---
 
 ## 📊 GitHub Stats
 
-
+<!-- Add your GitHub stats here -->
 
 ---
 
 ## 📫 Connect With Me
 
-* GitHub: https://github.com/SubhashAndroidDev
-* LinkedIn: https://www.linkedin.com/in/subhash-verma-396462166/
-* Email: vsubhash817@gmail.com
+* **GitHub:** [SubhashAndroidDev](https://github.com/SubhashAndroidDev)
+* **LinkedIn:** [Subhash Verma](https://www.linkedin.com/in/subhash-verma-396462166/)
+* **Email:** [vsubhash817@gmail.com](mailto:vsubhash817@gmail.com)
 
 ---
 
-⭐ Always learning new technologies and improving my Android development skills.
+## 🎯 Currently Learning
+
+* 🦋 Advanced Flutter & Dart
+* 📱 Cross-platform Android & iOS Development
+* 🔥 Firebase & Push Notifications
+* 🧠 Flutter State Management
+* 🤖 Generative AI & AI-powered Applications
+
+---
+
+⭐ **Thanks for visiting my profile!**
